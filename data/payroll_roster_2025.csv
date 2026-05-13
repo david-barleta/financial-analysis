@@ -1,0 +1,81 @@
+EmployeeID,Name,Department,Position,HireDate,BaseSalary,PensionMatchRate,EmployerTaxRate,OtherContributionRate,BonusTargetPercent,TerminationDate
+1001,Parker Moore,Engineering,Engineering Lead,2025-01-01,123000,0.04,0.08,0.01,0.13
+1002,Parker Thomas,Engineering,Engineering I,2025-01-01,155000,0.04,0.08,0.01,0.17
+1003,Kendall Clark,Engineering,Engineering Senior,2025-01-01,140000,0.04,0.08,0.01,0.15
+1004,Riley Jones,Engineering,Engineering Senior,2025-01-01,147000,0.04,0.08,0.01,0.19
+1005,Morgan Williams,Engineering,Engineering Senior,2025-01-01,168000,0.04,0.08,0.01,0.06
+1006,Blake Martinez,Engineering,Engineering I,2025-01-01,125000,0.04,0.08,0.01,0.16
+1007,Harper Williams,Engineering,Engineering Senior,2025-01-01,190000,0.04,0.08,0.01,0.09
+1008,Elliot Miller,Engineering,Engineering II,2025-01-01,128000,0.04,0.08,0.01,0.06
+1009,Kendall Hernandez,Engineering,Engineering I,2025-01-01,130000,0.04,0.08,0.01,0.18
+1010,Harper Martinez,Engineering,Engineering Senior,2025-01-01,178000,0.04,0.08,0.01,0.15
+1011,Drew Gonzalez,Engineering,Engineering Senior,2025-01-01,165000,0.04,0.08,0.01,0.08
+1012,Emerson Walker,Engineering,Engineering II,2025-01-01,129000,0.04,0.08,0.01,0.14
+1013,Devin Harris,Engineering,Engineering Lead,2025-01-01,151000,0.04,0.08,0.01,0.07
+1014,Riley Walker,Engineering,Engineering I,2025-01-01,148000,0.04,0.08,0.01,0.15
+1015,Parker Ramirez,Engineering,Engineering Lead,2025-01-01,124000,0.04,0.08,0.01,0.17
+1016,Riley Williams,Engineering,Engineering Senior,2025-01-01,147000,0.04,0.08,0.01,0.19
+1017,Reese Perez,Engineering,Engineering Lead,2025-01-01,183000,0.04,0.08,0.01,0.11
+1018,Casey Martinez,Engineering,Engineering Senior,2025-01-01,137000,0.04,0.08,0.01,0.09
+1019,Sasha Martin,Engineering,Engineering Lead,2025-01-01,174000,0.04,0.08,0.01,0.18
+1020,Quinn Davis,Engineering,Engineering I,2025-01-01,137000,0.04,0.08,0.01,0.13
+1021,Kendall Johnson,Engineering,Engineering II,2025-01-01,134000,0.04,0.08,0.01,0.07
+1022,Payton Thompson,Engineering,Engineering Lead,2025-01-01,174000,0.04,0.08,0.01,0.14
+1023,Harper Lee,Engineering,Engineering I,2025-01-01,179000,0.04,0.08,0.01,0.13
+1024,Hayden Harris,Engineering,Engineering Senior,2025-01-01,134000,0.04,0.08,0.01,0.15
+1025,Kendall Perez,Engineering,Engineering Lead,2025-01-01,163000,0.04,0.08,0.01,0.07
+1026,Drew Thomas,Engineering,Engineering Senior,2025-01-01,120000,0.04,0.08,0.01,0.19
+1027,Shawn Sanchez,Product,Product I,2025-01-01,121000,0.04,0.08,0.01,0.13
+1028,Nico Perez,Product,Product II,2025-01-01,129000,0.04,0.08,0.01,0.18
+1029,Casey Gonzalez,Product,Product I,2025-01-01,158000,0.04,0.08,0.01,0.07
+1030,Blake Lopez,Product,Product Senior,2025-01-01,141000,0.04,0.08,0.01,0.05
+1031,Mika Ramirez,Product,Product I,2025-01-01,161000,0.04,0.08,0.01,0.1
+1032,Parker Robinson,Sales,Sales Lead,2025-01-01,90000,0.04,0.08,0.01,0.06
+1033,Rene Williams,Sales,Sales II,2025-01-01,148000,0.04,0.08,0.01,0.16
+1034,Hayden Taylor,Sales,Sales Lead,2025-01-01,150000,0.04,0.08,0.01,0.07
+1035,Reese Walker,Sales,Sales II,2025-01-01,149000,0.04,0.08,0.01,0.16
+1036,Emerson Hernandez,Sales,Sales Senior,2025-01-01,131000,0.04,0.08,0.01,0.2
+1037,Rowan Robinson,Sales,Sales II,2025-01-01,146000,0.04,0.08,0.01,0.12
+1038,Parker Williams,Sales,Sales II,2025-01-01,123000,0.04,0.08,0.01,0.05
+1039,Elliot Davis,Sales,Sales I,2025-01-01,80000,0.04,0.08,0.01,0.06
+1040,Parker Williams,Sales,Sales I,2025-01-01,84000,0.04,0.08,0.01,0.18
+1041,Shawn Davis,Sales,Sales II,2025-01-01,115000,0.04,0.08,0.01,0.15
+1042,Devin Jones,Sales,Sales Lead,2025-01-01,140000,0.04,0.08,0.01,0.09
+1043,Payton Anderson,Marketing,Marketing Lead,2025-01-01,82000,0.04,0.08,0.01,0.06
+1044,Quinn Anderson,Marketing,Marketing I,2025-01-01,96000,0.04,0.08,0.01,0.12
+1045,Hayden Perez,Marketing,Marketing Lead,2025-01-01,111000,0.04,0.08,0.01,0.06
+1046,Sasha Lopez,Marketing,Marketing II,2025-01-01,121000,0.04,0.08,0.01,0.18
+1047,Reese Miller,Marketing,Marketing Lead,2025-01-01,104000,0.04,0.08,0.01,0.12
+1048,Drew Martinez,Customer Success,Customer Success I,2025-01-01,94000,0.04,0.08,0.01,0.09
+1049,Rowan Clark,Customer Success,Customer Success I,2025-01-01,100000,0.04,0.08,0.01,0.06
+1050,Taylor Walker,Customer Success,Customer Success Lead,2025-01-01,80000,0.04,0.08,0.01,0.07
+1051,Cameron Miller,Customer Success,Customer Success II,2025-01-01,90000,0.04,0.08,0.01,0.19
+1052,Harper Smith,Customer Success,Customer Success Lead,2025-01-01,89000,0.04,0.08,0.01,0.09
+1053,Avery Anderson,Customer Success,Customer Success Lead,2025-01-01,109000,0.04,0.08,0.01,0.19
+1054,Casey Miller,G&A,G&A I,2025-01-01,112000,0.04,0.08,0.01,0.08
+1055,Elliot Harris,G&A,G&A I,2025-01-01,82000,0.04,0.08,0.01,0.16
+1056,Jordan Martin,G&A,G&A II,2025-01-01,136000,0.04,0.08,0.01,0.13
+1057,Jordan Moore,G&A,G&A I,2025-01-01,85000,0.04,0.08,0.01,0.18
+1058,Blake Williams,Support,Support II,2025-01-01,70000,0.04,0.08,0.01,0.11
+1059,Elliot Lee,Support,Support Lead,2025-01-01,57000,0.04,0.08,0.01,0.14
+1060,Hayden Martin,Support,Support Senior,2025-01-01,91000,0.04,0.08,0.01,0.13
+1062,Avery Thomas,Sales,Sales I,2025-01-04,120000,0.04,0.08,0.01,0.19
+1061,Emerson Lopez,Engineering,Engineering I,2025-01-21,150000,0.04,0.08,0.01,0.09
+1063,Blake Martin,Engineering,Engineering I,2025-02-01,132000,0.04,0.08,0.01,0.06
+1064,Casey Walker,Product,Product I,2025-02-24,132000,0.04,0.08,0.01,0.18
+1066,Payton Perez,Support,Support Senior,2025-03-08,88000,0.04,0.08,0.01,0.05
+1065,Drew Thomas,Engineering,Engineering Senior,2025-03-09,189000,0.04,0.08,0.01,0.16
+1067,Hayden Brown,Engineering,Engineering I,2025-04-08,137000,0.04,0.08,0.01,0.09
+1068,Casey Martinez,Marketing,Marketing Senior,2025-05-05,88000,0.04,0.08,0.01,0.14
+1069,Hayden Perez,Engineering,Engineering II,2025-05-24,153000,0.04,0.08,0.01,0.13
+1070,Nico Johnson,G&A,G&A II,2025-06-04,86000,0.04,0.08,0.01,0.15
+1071,Sydney Sanchez,Engineering,Engineering II,2025-06-22,136000,0.04,0.08,0.01,0.15
+1073,Mika White,Engineering,Engineering II,2025-07-18,139000,0.04,0.08,0.01,0.13
+1072,Rowan Jackson,Engineering,Engineering I,2025-07-24,174000,0.04,0.08,0.01,0.13
+1074,Casey Anderson,Sales,Sales II,2025-08-03,96000,0.04,0.08,0.01,0.06
+1076,Hayden Brown,Sales,Sales II,2025-09-14,125000,0.04,0.08,0.01,0.17
+1075,Payton Lewis,G&A,G&A I,2025-09-19,80000,0.04,0.08,0.01,0.18
+1078,Alex Garcia,Customer Success,Customer Success II,2025-10-01,86000,0.04,0.08,0.01,0.17
+1077,Sasha Jones,Support,Support I,2025-10-02,70000,0.04,0.08,0.01,0.18
+1079,Nico Harris,Customer Success,Customer Success Senior,2025-11-03,80000,0.04,0.08,0.01,0.09
+1080,Nico Johnson,Engineering,Engineering II,2025-12-07,180000,0.04,0.08,0.01,0.08

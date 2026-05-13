@@ -1,0 +1,97 @@
+Month,Category,LineItem,Amount
+1/1/2025,Investing,Capital Expenditures,-1000000
+2/1/2025,Investing,Capital Expenditures,-600000
+3/1/2025,Investing,Capital Expenditures,-400000
+4/1/2025,Investing,Capital Expenditures,0
+5/1/2025,Investing,Capital Expenditures,0
+6/1/2025,Investing,Capital Expenditures,0
+7/1/2025,Investing,Capital Expenditures,-150000
+8/1/2025,Investing,Capital Expenditures,0
+9/1/2025,Investing,Capital Expenditures,0
+10/1/2025,Investing,Capital Expenditures,-150000
+11/1/2025,Investing,Capital Expenditures,0
+12/1/2025,Investing,Capital Expenditures,0
+1/1/2025,Operating,Change in Accounts Payable,23780.87
+2/1/2025,Operating,Change in Accounts Payable,4479.61
+3/1/2025,Operating,Change in Accounts Payable,-2030.91
+4/1/2025,Operating,Change in Accounts Payable,4974.54
+5/1/2025,Operating,Change in Accounts Payable,-4424.21
+6/1/2025,Operating,Change in Accounts Payable,908.61
+7/1/2025,Operating,Change in Accounts Payable,5382.77
+8/1/2025,Operating,Change in Accounts Payable,-1051.84
+9/1/2025,Operating,Change in Accounts Payable,-532.03
+10/1/2025,Operating,Change in Accounts Payable,288.06
+11/1/2025,Operating,Change in Accounts Payable,1963.7
+12/1/2025,Operating,Change in Accounts Payable,818.62
+1/1/2025,Operating,Change in Accounts Receivable,-63701.35
+2/1/2025,Operating,Change in Accounts Receivable,-1851.21
+3/1/2025,Operating,Change in Accounts Receivable,-18990.97
+4/1/2025,Operating,Change in Accounts Receivable,-10102.85
+5/1/2025,Operating,Change in Accounts Receivable,17115.12
+6/1/2025,Operating,Change in Accounts Receivable,-27022.87
+7/1/2025,Operating,Change in Accounts Receivable,18694.48
+8/1/2025,Operating,Change in Accounts Receivable,-21881.6
+9/1/2025,Operating,Change in Accounts Receivable,-10305.54
+10/1/2025,Operating,Change in Accounts Receivable,12897.2
+11/1/2025,Operating,Change in Accounts Receivable,-24584.91
+12/1/2025,Operating,Change in Accounts Receivable,-401.19
+1/1/2025,Financing,Debt Issued/(Repaid),0
+2/1/2025,Financing,Debt Issued/(Repaid),0
+3/1/2025,Financing,Debt Issued/(Repaid),0
+4/1/2025,Financing,Debt Issued/(Repaid),0
+5/1/2025,Financing,Debt Issued/(Repaid),0
+6/1/2025,Financing,Debt Issued/(Repaid),0
+7/1/2025,Financing,Debt Issued/(Repaid),0
+8/1/2025,Financing,Debt Issued/(Repaid),0
+9/1/2025,Financing,Debt Issued/(Repaid),0
+10/1/2025,Financing,Debt Issued/(Repaid),0
+11/1/2025,Financing,Debt Issued/(Repaid),0
+12/1/2025,Financing,Debt Issued/(Repaid),0
+1/1/2025,Operating,Depreciation & Amortization,0
+2/1/2025,Operating,Depreciation & Amortization,16666.67
+3/1/2025,Operating,Depreciation & Amortization,26666.67
+4/1/2025,Operating,Depreciation & Amortization,33333.33
+5/1/2025,Operating,Depreciation & Amortization,33333.33
+6/1/2025,Operating,Depreciation & Amortization,33333.33
+7/1/2025,Operating,Depreciation & Amortization,33333.33
+8/1/2025,Operating,Depreciation & Amortization,35833.33
+9/1/2025,Operating,Depreciation & Amortization,35833.33
+10/1/2025,Operating,Depreciation & Amortization,35833.33
+11/1/2025,Operating,Depreciation & Amortization,38333.33
+12/1/2025,Operating,Depreciation & Amortization,38333.33
+1/1/2025,Financing,Equity Injection,4000000
+2/1/2025,Financing,Equity Injection,0
+3/1/2025,Financing,Equity Injection,0
+4/1/2025,Financing,Equity Injection,0
+5/1/2025,Financing,Equity Injection,0
+6/1/2025,Financing,Equity Injection,0
+7/1/2025,Financing,Equity Injection,0
+8/1/2025,Financing,Equity Injection,0
+9/1/2025,Financing,Equity Injection,0
+10/1/2025,Financing,Equity Injection,0
+11/1/2025,Financing,Equity Injection,0
+12/1/2025,Financing,Equity Injection,0
+1/1/2025,Net,Net Change in Cash,2691220.76
+2/1/2025,Net,Net Change in Cash,-841461.12
+3/1/2025,Net,Net Change in Cash,-558131.13
+4/1/2025,Net,Net Change in Cash,-119719.42
+5/1/2025,Net,Net Change in Cash,-169076.2
+6/1/2025,Net,Net Change in Cash,-149247.59
+7/1/2025,Net,Net Change in Cash,-269806.75
+8/1/2025,Net,Net Change in Cash,-100117.45
+9/1/2025,Net,Net Change in Cash,-18643.65
+10/1/2025,Net,Net Change in Cash,-154778.24
+11/1/2025,Net,Net Change in Cash,47032.15
+12/1/2025,Net,Net Change in Cash,198437.18
+1/1/2025,Operating,Net Income,-268858.76
+2/1/2025,Operating,Net Income,-260756.19
+3/1/2025,Operating,Net Income,-163775.92
+4/1/2025,Operating,Net Income,-147924.44
+5/1/2025,Operating,Net Income,-215100.44
+6/1/2025,Operating,Net Income,-156466.66
+7/1/2025,Operating,Net Income,-177217.33
+8/1/2025,Operating,Net Income,-113017.34
+9/1/2025,Operating,Net Income,-43639.41
+10/1/2025,Operating,Net Income,-53796.83
+11/1/2025,Operating,Net Income,31320.03
+12/1/2025,Operating,Net Income,159686.42
